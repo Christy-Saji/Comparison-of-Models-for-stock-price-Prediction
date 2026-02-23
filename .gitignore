@@ -1,0 +1,136 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# =============================================================================
+# Virtual Environments
+# =============================================================================
+# The FDA/ folder is a venv — ignore the entire thing
+FDA/
+venv/
+env/
+.venv/
+.env/
+ENV/
+
+# =============================================================================
+# Jupyter Notebooks
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb
+
+# =============================================================================
+# Machine Learning / Data Science Artifacts
+# =============================================================================
+# Trained model files (can be large & reproducible)
+models/*.pkl
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.joblib
+models/*.bin
+
+# Prophet / Stan cache
+/prophet_cache/
+*.stan.pkl
+
+# TensorFlow / Keras
+*.tf
+*.hdf5
+logs/
+tensorboard_logs/
+
+# =============================================================================
+# Data Files (often large or sensitive)
+# =============================================================================
+*.csv
+*.xlsx
+*.xls
+*.json
+*.parquet
+*.feather
+*.db
+*.sqlite
+*.sqlite3
+data/
+datasets/
+raw_data/
+
+# =============================================================================
+# Streamlit
+# =============================================================================
+.streamlit/secrets.toml
+
+# =============================================================================
+# Environment & Secrets
+# =============================================================================
+.env
+.env.*
+*.env
+secrets.toml
+config.toml
+*.key
+*.pem
+
+# =============================================================================
+# OS-generated files
+# =============================================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =============================================================================
+# IDEs & Editors
+# =============================================================================
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm / JetBrains
+.idea/
+*.iml
+
+# Spyder
+.spyproject/
+
+# =============================================================================
+# Miscellaneous
+# =============================================================================
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
